@@ -1,0 +1,15 @@
+item,value
+rows_downloaded,3848245
+exact_duplicate_rows_removed,21
+conflicting_duplicate_rows_removed,1
+rows_used,3847474
+places,59833
+counties,235
+first_month,24084
+last_month_used,24319
+rows_in_partial_last_month_dropped,749
+rows_with_zero_liquor,532533
+places_never_any_liquor,7418
+negative_liquor_rows,0
+gaps_in_a_place_series,3223
+places_with_last_filing_before_2026_07,37022
