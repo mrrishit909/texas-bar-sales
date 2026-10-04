@@ -1,0 +1,202 @@
+{
+  "pulled": "2026-10-04",
+  "rows": 3848245,
+  "source": "https://data.texas.gov/resource/naix-2893",
+  "files": {
+    "part_000.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=0",
+      "bytes": 10643973,
+      "sha256": "ffd2ca6ce8fb32d24944274ca9b4813826e6082d3c0b1322b0bad070ba343726"
+    },
+    "part_001.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=100000",
+      "bytes": 10643551,
+      "sha256": "b22d16606811b3004bce4135eb8c3bb3ec1d81bac3d0f62160efbad079bc5228"
+    },
+    "part_002.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=200000",
+      "bytes": 10637705,
+      "sha256": "789d7d5d99bffc31beb9c4e0165a70e4e2daaa1a8a2ff6267b3556008cce3787"
+    },
+    "part_003.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=300000",
+      "bytes": 10643289,
+      "sha256": "a5dd776cdcd5f96065ceeef7f546f92a53904870ecb52803fadbef8a3bee4a10"
+    },
+    "part_004.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=400000",
+      "bytes": 10638480,
+      "sha256": "c9bc9210ed44ee01687681c23a0efadaa0a5dac9180243446f169046f47ec4a8"
+    },
+    "part_005.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=500000",
+      "bytes": 10642142,
+      "sha256": "0e1025a01dd0728da2acdaecd42cff2231fa1b12b153f97551df6f92efc85741"
+    },
+    "part_006.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=600000",
+      "bytes": 10643674,
+      "sha256": "6d3146d457b03468da773f87ce55bc1245745c298cc69fb133a2fb33cd64afbe"
+    },
+    "part_007.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=700000",
+      "bytes": 10644435,
+      "sha256": "ad945514339b2c3585ba43bbd8d1c755a34b057c8373c8e66fd5945d4bec9af9"
+    },
+    "part_008.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=800000",
+      "bytes": 10637572,
+      "sha256": "9040fe321cf3026a71311eb7a6d23c59246309ea61daf9e2eb2fc0aef15f3056"
+    },
+    "part_009.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=900000",
+      "bytes": 10627447,
+      "sha256": "8a30c313fe8e3d4ce648872310e957a24b48623e11086ccab05ea99b453e3f14"
+    },
+    "part_010.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=1000000",
+      "bytes": 10504700,
+      "sha256": "fcc22c852c7cfcdbb0d57fe2f360da45df3c69a473d450b1bcdeb323992696c1"
+    },
+    "part_011.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=1100000",
+      "bytes": 10339601,
+      "sha256": "360732881169580f570ca1a46888a3aae1a0a710feaafffb190f898b6f8549bb"
+    },
+    "part_012.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=1200000",
+      "bytes": 10371616,
+      "sha256": "eb006aa3b2f16813bb5c4e636b208e4de2d31d138f277a0c4a726bbc2de347ae"
+    },
+    "part_013.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=1300000",
+      "bytes": 10346818,
+      "sha256": "bf8a84b0551d5660f186534fd975912d090bb80328ecb4506e31b70ac7e37ee0"
+    },
+    "part_014.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=1400000",
+      "bytes": 10166410,
+      "sha256": "c9bd1212097e157eea5074d6fcbb519afd1d5e16d75617718387301e87e9695f"
+    },
+    "part_015.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=1500000",
+      "bytes": 10310702,
+      "sha256": "928b03117b6516a2ff5db9b958991d71fb13f6404035f04037be2043bad8bce7"
+    },
+    "part_016.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=1600000",
+      "bytes": 10011954,
+      "sha256": "e32166ed6ebff0b42d5e9ea342fde3da5fabb2f0bdacc9b5675c66edf82117f0"
+    },
+    "part_017.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=1700000",
+      "bytes": 10193079,
+      "sha256": "89c9f0c70a11e09193b958abdc9e9fbcdf823b9d6e5b3ebb2f64efd9cad511ab"
+    },
+    "part_018.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=1800000",
+      "bytes": 10216244,
+      "sha256": "accf49b7792497288f8d8137affdc4cbacb59e2338ce507b3724dc5e2cba45ae"
+    },
+    "part_019.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=1900000",
+      "bytes": 10061744,
+      "sha256": "f738d6ef9aa8c34ed73fd141a17d07fabd4e63a7d6fe68028b3321e8aed8df1d"
+    },
+    "part_020.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=2000000",
+      "bytes": 9580479,
+      "sha256": "5ab028637973a6a4f2bfb7d4efb6e7610866e9d35aa611908229f024b2e9f4bb"
+    },
+    "part_021.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=2100000",
+      "bytes": 10102799,
+      "sha256": "e8573c2bede35fa8e2c47147b868cd83511157b778160cb25780bfa492bbecb7"
+    },
+    "part_022.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=2200000",
+      "bytes": 10191637,
+      "sha256": "5ab3333a590e49e75f26d898380b9e49df0728808e3d65a9fe0c6d23f3daf1d8"
+    },
+    "part_023.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=2300000",
+      "bytes": 10113176,
+      "sha256": "bfae57bf14149e5e48bd14398c0b00c35612f48291a56bd02ccb43da7681e6e9"
+    },
+    "part_024.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=2400000",
+      "bytes": 10197625,
+      "sha256": "f6eaaa22ccb34f194e5bcdca808a18b3680e2b9e2fe4a3f85499ced335fbf787"
+    },
+    "part_025.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=2500000",
+      "bytes": 10119531,
+      "sha256": "8813c89303f771c855e5bffede14abddeb1fc24da12ce509419b5e6798c8fb9d"
+    },
+    "part_026.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=2600000",
+      "bytes": 10109380,
+      "sha256": "54347a67017f2b4d742fcb7c7b4d96968b39deb2a1ff61d601f3b61a81237ab0"
+    },
+    "part_027.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=2700000",
+      "bytes": 10082441,
+      "sha256": "43fd0cfa7a28ce6d6b5c056a2613bcfa5ab3a6b6912a1024c03a2a30f8c72d01"
+    },
+    "part_028.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=2800000",
+      "bytes": 10046609,
+      "sha256": "0559dafe1839f40b26388f8344067cd767cacf83afaddeda10969debc107a9a8"
+    },
+    "part_029.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=2900000",
+      "bytes": 10135529,
+      "sha256": "50d2b9f7b201ad3e1d8ae3236c9d859856087349a4d6cbc852aec77af68f937c"
+    },
+    "part_030.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=3000000",
+      "bytes": 10139046,
+      "sha256": "1489a38e7dbe14c17f20d31615322d2fbbcde045c2155f54f171b9592784adad"
+    },
+    "part_031.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=3100000",
+      "bytes": 10149045,
+      "sha256": "3a62b0267530ef48d7a4bf70c62d726f1f2df188fb7fcd2b5ce45ebe3bc02246"
+    },
+    "part_032.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=3200000",
+      "bytes": 10085774,
+      "sha256": "5034ebd6c3eac97a9a6bf26649105ead3d26dd33a15cd479a4d17e300e59e25b"
+    },
+    "part_033.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=3300000",
+      "bytes": 10130281,
+      "sha256": "cd75e408e3d99e6ab7e8f74796c0648b4ddbe97f8a9202cfad70ae5a35d673e4"
+    },
+    "part_034.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=3400000",
+      "bytes": 10058237,
+      "sha256": "87da8abf62b48d7ae6a6d6e47aad8fcdbbfad52ca13497a7dbd0a27b674d90e4"
+    },
+    "part_035.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=3500000",
+      "bytes": 10035308,
+      "sha256": "324c4544b2d4860c722c2f99f7f880c6bd0a9f3874b1e4e529cd1e1dd53ac608"
+    },
+    "part_036.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=3600000",
+      "bytes": 9980602,
+      "sha256": "68e66c05c89e800595656e418133190a45cd2f88be747223ead24ec4f36b471f"
+    },
+    "part_037.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=3700000",
+      "bytes": 10000178,
+      "sha256": "54988b8ca4e4611f1ec062ed954c5cd660ff74f9981862f97a6818c45992ae31"
+    },
+    "part_038.csv": {
+      "url": "https://data.texas.gov/resource/naix-2893.csv?$select=taxpayer_number,location_number,location_county,obligation_end_date_yyyymmdd,responsibility_begin_date_yyyymmdd,responsibility_end_date_yyyymmdd,liquor_receipts,total_receipts&$order=:id&$limit=100000&$offset=3800000",
+      "bytes": 4776321,
+      "sha256": "195fc5f99266430edec4d0e93b017157cf43c74e63070984ebea524e3ea437fc"
+    }
+  }
+}
